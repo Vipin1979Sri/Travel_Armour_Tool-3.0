@@ -1,0 +1,66 @@
+[
+  {
+    "plan": "iStudent Plan Excluding US & Canada",
+    "coverage": "$75,000",
+    "age": ["16-40 Yrs"],
+    "duration": ["30 Days", "60 Days", "90 Days", "180 Days", "365 Days"],
+    "premium": {
+      "16-40 Yrs": {
+        "30 Days": 983,
+        "60 Days": 2671,
+        "90 Days": 4430,
+        "180 Days": 5848,
+        "365 Days": 11858
+      }
+    },
+    "doc": "assets/iStudentExCvr.png"
+  },
+  {
+    "plan": "iStudent Plan Excluding US & Canada",
+    "coverage": "$150,000",
+    "age": ["16-40 Yrs"],
+    "duration": ["30 Days", "60 Days", "90 Days", "180 Days", "365 Days"],
+    "premium": {
+      "16-40 Yrs": {
+        "30 Days": 1150,
+        "60 Days": 2822,
+        "90 Days": 4750,
+        "180 Days": 7250,
+        "365 Days": 14702
+      }
+    },
+    "doc": "assets/iStudentExCvr.png"
+  },
+  {
+    "plan": "iStudent Plan Including US & Canada",
+    "coverage": "$75,000",
+    "age": ["16-40 Yrs"],
+    "duration": ["30 Days", "60 Days", "90 Days", "180 Days", "365 Days"],
+    "premium": {
+      "16-40 Yrs": {
+        "30 Days": 1242,
+        "60 Days": 3371,
+        "90 Days": 5765,
+        "180 Days": 10112,
+        "365 Days": 19071
+      }
+    },
+    "doc": "assets/iStudentInCvr.png"
+  },
+  {
+    "plan": "iStudent Plan Including US & Canada",
+    "coverage": "$200,000",
+    "age": ["16-40 Yrs"],
+    "duration": ["30 Days", "60 Days", "90 Days", "180 Days", "365 Days"],
+    "premium": {
+      "16-40 Yrs": {
+        "30 Days": 1463,
+        "60 Days": 3587,
+        "90 Days": 6136,
+        "180 Days": 11329,
+        "365 Days": 23128
+      }
+    },
+    "doc": "assets/iStudentInCvr.png"
+  }
+]  
