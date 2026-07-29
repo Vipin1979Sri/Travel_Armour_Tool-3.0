@@ -3474,9 +3474,9 @@
     "age": ["1-40 Yrs", "41-60 Yrs", "61-70 Yrs"],
     "duration": ["365 Days"],
     "premium": {
-      "1-40 Yrs": {"365 Days": 14873},
-      "41-60 Yrs": {"365 Days": 19706},
-      "61-70 Yrs": {"365 Days": 37227}
+      "1-40 Yrs": {"365 Days": 12603},
+      "41-60 Yrs": {"365 Days": 16701},
+      "61-70 Yrs": {"365 Days": 31548}
     },
     "doc": "assets/365iSilverCvr.png"
     },
